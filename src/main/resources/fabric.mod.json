@@ -1,0 +1,22 @@
+{
+	"schemaVersion": 1,
+	"id": "flightbrake",
+	"version": "${version}",
+	"name": "Flight Brake",
+	"description": "Creative flight stops quickly on any axis with no movement key held.",
+	"authors": ["litsush"],
+	"license": "CC0-1.0",
+	"icon": "assets/flightbrake/icon.png",
+	"environment": "client",
+	"mixins": [
+		{
+			"config": "flightbrake.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25"
+	}
+}
